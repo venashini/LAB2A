@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    color: #8bc34a;
+}
+
+/* TABLE */
+.cv-table {
+    width: 70%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+/* CELLS */
+.cv-table td,
+.cv-table th {
+    border: 1px solid #8bc34a;
+    padding: 8px;
+}
+
+/* SECTION HEADERS */
+.section-header {
+    background-color: #8bc34a;
+    color: white;
+    text-align: center;
+}
+
+/* LABEL COLUMN */
+.label {
+    width: 150px;
+    font-weight: bold;
+}
+
+/* IMAGE */
+.image-cell {
+    width: 150px;
+    text-align: center;
+}
+
+.image-cell img {
+    width: 120px;
+    height: auto;
+}
+
+/* HOBBY LIST */
+.hobby {
+    list-style-type: square;
+    padding-left: 20px;
+}
